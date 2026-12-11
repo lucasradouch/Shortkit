@@ -7,12 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A0151D0F2D43213900BFD59C /* CommandDirectory.md in Resources */ = {isa = PBXBuildFile; fileRef = A0151D0C2D43213900BFD59C /* CommandDirectory.md */; };
 		A0151D102D43213900BFD59C /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A0151D0D2D43213900BFD59C /* LICENSE */; };
 		A0151D112D43213900BFD59C /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = A0151D0E2D43213900BFD59C /* README.md */; };
 		A01EBB1F2ACD11A7007CDFAF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */; };
 		A098EBAE2D5163DB005A484F /* CommandSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A098EBAD2D5163DB005A484F /* CommandSettings.swift */; };
-		A098EBB42D518D07005A484F /* TestProfile.json in Resources */ = {isa = PBXBuildFile; fileRef = A098EBB32D518D07005A484F /* TestProfile.json */; };
 		A099F4972D4C043300A720AE /* ShortkitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4952D4C043300A720AE /* ShortkitApp.swift */; };
 		A099F4982D4C043300A720AE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4942D4C043300A720AE /* AppDelegate.swift */; };
 		A099F4AF2D4C044100A720AE /* BackgroundService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F49F2D4C044100A720AE /* BackgroundService.swift */; };
@@ -32,14 +30,12 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A0151D0C2D43213900BFD59C /* CommandDirectory.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CommandDirectory.md; sourceTree = "<group>"; };
 		A0151D0D2D43213900BFD59C /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		A0151D0E2D43213900BFD59C /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		A01EBB172ACD11A6007CDFAF /* Shortkit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shortkit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A01EBB232ACD11A7007CDFAF /* Shortkit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Shortkit.entitlements; sourceTree = "<group>"; };
 		A098EBAD2D5163DB005A484F /* CommandSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandSettings.swift; sourceTree = "<group>"; };
-		A098EBB32D518D07005A484F /* TestProfile.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = TestProfile.json; sourceTree = "<group>"; };
 		A099F4942D4C043300A720AE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A099F4952D4C043300A720AE /* ShortkitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortkitApp.swift; sourceTree = "<group>"; };
 		A099F4992D4C044100A720AE /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
@@ -76,8 +72,6 @@
 				A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */,
 				A0151D0D2D43213900BFD59C /* LICENSE */,
 				A0151D0E2D43213900BFD59C /* README.md */,
-				A098EBB32D518D07005A484F /* TestProfile.json */,
-				A0151D0C2D43213900BFD59C /* CommandDirectory.md */,
 				A099F4962D4C043300A720AE /* App */,
 				A099F4AE2D4C044100A720AE /* Views */,
 				A099F4A32D4C044100A720AE /* Services */,
@@ -215,11 +209,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				A01EBB1F2ACD11A7007CDFAF /* Assets.xcassets in Resources */,
-				A0151D0F2D43213900BFD59C /* CommandDirectory.md in Resources */,
 				A099F4BD2D4C044100A720AE /* FeedbackSuccess.wav in Resources */,
 				A099F4BE2D4C044100A720AE /* FeedbackError.wav in Resources */,
 				A0151D102D43213900BFD59C /* LICENSE in Resources */,
-				A098EBB42D518D07005A484F /* TestProfile.json in Resources */,
 				A0151D112D43213900BFD59C /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

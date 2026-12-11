@@ -1,130 +1,76 @@
-<br />
-<div align="center">
-  <a href="https://lucasradouch.com/shortkit">
-    <img src="https://lucasradouch.com/assets/images/apps/shortkit.png" alt="Shortkit" width="80" height="80">
-  </a>
-</div>
-
 # Shortkit
 
 Shortkit is a custom command running tool for macOS.
 
-![Screenshot](https://lucasradouch.com/assets/images/shortkit/shortkit-screenshot.png?)
+[lucasradouch.com/shortkit](https://lucasradouch.com/shortkit)
 
 ## System Requirements
 
-* Apple Silicon or Intel® Mac
-* macOS v12.4+
-* Sufficient user permissions to run each command
+* Apple Silicon or Intel Mac
+* macOS 12.4 or later
+* Permission to run each command
 
 ## Installation
 
-Download [Shortkit.zip](https://github.com/lucasradouch/Shortkit/releases/latest/download/Shortkit.zip) or get it from [lucasradouch.com/shortkit](https://lucasradouch.com/shortkit).
+Download [Shortkit.zip](https://github.com/lucasradouch/Shortkit/releases/latest/download/Shortkit.zip).
 
-The zip is not signed with an Apple certificate. Unzip it, then right-click Shortkit and choose Open the first time.
+The zip is not signed with an Apple certificate. Unzip it, move Shortkit to the Applications folder, then right-click Shortkit and choose Open the first time.
 
 ## How to Use Shortkit
 
-### General
+Shortkit lives in the menu bar. The menu lists your commands, then Settings, then Quit. Click a command to run it. Choose Settings to open the window.
 
-Use the Shortkit menu bar icon to access commands and open the App Preferences. The icon provides visual feedback when commands run:
-- Green flash indicates successful execution
-- Red flash indicates command failure
+The icon flashes green when a command exits cleanly, yellow when it exits with an error, and red when the command cannot be run.
 
-### Startup Configuration
+### Adding a Command
 
-To have Shortkit launch automatically with your Mac:
-1. Open Preferences from the menu bar icon
-2. Go to the Settings tab
-3. Click "Open System Settings"
-4. Add Shortkit to your login items
+1. Open Settings from the menu bar
+2. On the Commands tab, click the plus button
+3. Enter a name and the command
+4. Save
 
-### Adding Commands
+Drag a row to change its place in the menu. Use the gear to edit a command and the minus button to delete it. Each row has a status light for the last result.
 
-1. Open Preferences from the menu bar icon
-2. Navigate to the Commands tab
-3. Click the plus (+) button to add a new command
-4. Enter a display name and the command to run
-5. Drag rows to reorder them in the menu
+Commands run in a shell as you. There is no window for typing a password or answering a prompt, so a command that waits for input will fail. Try the command in Terminal first if you are not sure.
 
 Example commands:
 
-| Name                           | Command                                                        |
-|--------------------------------|----------------------------------------------------------------|
-| Say Hi                         | say hi                                                         |
-| Open Google                    | open "https://google.com"                                      |
-| Shortcut 1                     | shortcuts run "Shortcut 1"                                     |
-| Open Apps                      | open -a "Mail" && open -a "Calendar"                           |
-| Run Script                     | /Users/username/shortkit_scripts/script_1.sh                   |
+| Name | Command |
+| --- | --- |
+| Say Hi | `say hi` |
+| Open Google | `open "https://google.com"` |
+| Open Mail | `open -a "Mail"` |
+| Run a Shortcut | `shortcuts run "Shortcut Name"` |
+| Run a Script | `/Users/username/scripts/script.sh` |
 
-### Command Directory
+To run a script file, save it, make it executable with `chmod +x`, and put that path in the command.
 
-For detailed examples and command suggestions, see the [Shortkit Command Directory](https://github.com/lucasradouch/Shortkit/blob/main/CommandDirectory.md).
+### Log
 
-### Running Scripts
+The Log tab lists recent runs. Clear removes the list. Shortkit keeps the latest 300 lines.
 
-To run script files through Shortkit:
+### Settings
 
-1. Create a scripts directory (e.g., /Users/username/shortkit_scripts)
-2. Save your script and make it executable
-3. Add a command in Shortkit pointing to your script
-4. Run it from the menu bar
+* Profile. Import or export the command list as a file.
+* Open at Login. Launch Shortkit when you sign in. If macOS needs approval, use the System Settings button.
+* Notifications. Turn on Show Notifications. If macOS has not allowed them yet, use the System Settings button.
+* Sound. Glass when a command finishes, Basso when it fails.
 
-### Command Feedback
+## Troubleshooting
 
-Shortkit provides multiple forms of feedback:
-- Visual feedback via menu bar icon color
-- Optional sound effects (configurable in Settings)
-- Detailed execution log in the Log tab
-- Error messages for failed commands
+1. Check the Log tab for the message from the last run
+2. Run the same command in Terminal
+3. Confirm the command does not ask for a password or other input
+4. Quit Shortkit and open it again
 
-### Profiles
+## Uninstallation
 
-Manage your command configurations using profiles:
+1. Quit Shortkit
+2. Remove it from Login Items if you added it
+3. Move Shortkit to the Trash
 
-1. Create a profiles directory (e.g., /Users/username/shortkit_profiles)
-2. In Settings tab:
-   - Click "Export Profile" to save current configuration
-   - Click "Import Profile" to load a saved configuration
+Shortkit is released under the [MIT License](LICENSE).
 
-### Limitations
-
-- No interactive shell window (commands requiring user input will fail)
-- Password-protected commands are not supported
-- Some system commands may be restricted on newer macOS versions
-- Commands require appropriate user permissions
-
-### Troubleshooting
-
-If commands fail to run:
-
-1. Check the Log tab for detailed error messages
-2. Try running the command in Terminal first
-3. Verify macOS compatibility (especially for system commands)
-4. Ensure you have necessary permissions
-5. Restart Shortkit or your Mac if needed
-
-### Uninstallation
-
-To uninstall Shortkit:
-1. Quit the app
-2. Remove it from Login Items if configured
-3. Move the app to trash
-
-## Community
-
-### Contribute
-
-Have suggestions or found a bug? Please:
-- Report issues on GitHub
-- Share interesting use cases
-- Suggest new features
-
-All contributions are welcome under the official Shortkit [LICENSE](https://github.com/lucasradouch/Shortkit/blob/main/LICENSE).
-
-### Contact
-
-Lucas Radouch
-
-𝕏 - [@lucasradouch](https://x.com/lucasradouch)  
-Email - [dev@lucasradouch.com](mailto:dev@lucasradouch.com)
+Lucas Radouch  
+[@lucasradouch](https://x.com/lucasradouch)  
+[dev@lucasradouch.com](mailto:dev@lucasradouch.com)
