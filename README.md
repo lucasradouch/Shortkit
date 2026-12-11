@@ -1,13 +1,13 @@
 <br />
 <div align="center">
   <a href="https://lucasradouch.com/shortkit">
-    <img src="https://lucasradouch.com/assets/images/shortkit/shortkit-logo.png" alt="Shortkit Logo" width="80" height="80">
+    <img src="https://lucasradouch.com/assets/images/apps/shortkit.png" alt="Shortkit" width="80" height="80">
   </a>
 </div>
 
 # Shortkit
 
-Shortkit is a lightweight menu bar tool for macOS that runs custom commands.
+Shortkit is a custom command running tool for macOS.
 
 ![Screenshot](https://lucasradouch.com/assets/images/shortkit/shortkit-screenshot.png?)
 
@@ -19,7 +19,9 @@ Shortkit is a lightweight menu bar tool for macOS that runs custom commands.
 
 ## Installation
 
-You can download the latest version from <https://lucasradouch.com/shortkit> or the [Releases page](https://github.com/lucasradouch/Shortkit/releases).
+Download [Shortkit.zip](https://github.com/lucasradouch/Shortkit/releases/latest/download/Shortkit.zip) or get it from [lucasradouch.com/shortkit](https://lucasradouch.com/shortkit).
+
+The zip is not signed with an Apple certificate. Unzip it, then right-click Shortkit and choose Open the first time.
 
 ## How to Use Shortkit
 
@@ -51,8 +53,8 @@ Example commands:
 |--------------------------------|----------------------------------------------------------------|
 | Say Hi                         | say hi                                                         |
 | Open Google                    | open "https://google.com"                                      |
-| Camera & Lights                | shortcuts run "Lights Camera Action"                           |
-| Work Apps                      | open -a "Mail" && open -a "Calendar"                           |
+| Shortcut 1                     | shortcuts run "Shortcut 1"                                     |
+| Open Apps                      | open -a "Mail" && open -a "Calendar"                           |
 | Run Script                     | /Users/username/shortkit_scripts/script_1.sh                   |
 
 ### Command Directory
@@ -113,7 +115,7 @@ To uninstall Shortkit:
 
 ### Contribute
 
-Interested in contributing? Have suggestions or found a bug? Please:
+Have suggestions or found a bug? Please:
 - Report issues on GitHub
 - Share interesting use cases
 - Suggest new features

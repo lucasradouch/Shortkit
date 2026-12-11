@@ -13,29 +13,24 @@ struct TabsView: View {
         TabView {
             CommandsTab()
                 .tabItem {
-                    Text("Commands")
-                    Image(systemName: "keyboard")
+                    Label("Commands", systemImage: "terminal")
                 }
 
             LogTab()
                 .tabItem {
-                    Text("Log")
-                    Image(systemName: "doc.plaintext")
+                    Label("Log", systemImage: "list.bullet.rectangle")
                 }
 
             SettingsTab()
                 .tabItem {
-                    Text("Settings")
-                    Image(systemName: "gearshape")
+                    Label("Settings", systemImage: "gearshape")
                 }
 
             InfoTab()
                 .tabItem {
-                    Text("Info")
-                    Image(systemName: "info.circle")
+                    Label("Info", systemImage: "info.circle")
                 }
         }
-        .padding(15)
     }
 }
 

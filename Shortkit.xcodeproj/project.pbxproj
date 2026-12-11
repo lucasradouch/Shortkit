@@ -10,38 +10,52 @@
 		A0151D0F2D43213900BFD59C /* CommandDirectory.md in Resources */ = {isa = PBXBuildFile; fileRef = A0151D0C2D43213900BFD59C /* CommandDirectory.md */; };
 		A0151D102D43213900BFD59C /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A0151D0D2D43213900BFD59C /* LICENSE */; };
 		A0151D112D43213900BFD59C /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = A0151D0E2D43213900BFD59C /* README.md */; };
-		A0151D132D44230900BFD59C /* CommandsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D122D44230500BFD59C /* CommandsTab.swift */; };
-		A0151D152D4423D500BFD59C /* LogTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D142D4423D300BFD59C /* LogTab.swift */; };
-		A0151D172D44240000BFD59C /* InfoTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D162D4423FD00BFD59C /* InfoTab.swift */; };
-		A0151D1F2D4426BA00BFD59C /* SettingsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D1E2D4426AE00BFD59C /* SettingsTab.swift */; };
-		A0151D2D2D44439E00BFD59C /* CommandStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D2C2D44439C00BFD59C /* CommandStore.swift */; };
-		A0151D2F2D4443D800BFD59C /* StatusBarMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D2E2D4443D100BFD59C /* StatusBarMenu.swift */; };
-		A0151D332D4448A300BFD59C /* TabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D322D44489800BFD59C /* TabsView.swift */; };
-		A0151D372D44514C00BFD59C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0151D362D44514A00BFD59C /* AppDelegate.swift */; };
-		A01EBB1B2ACD11A6007CDFAF /* ShortkitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01EBB1A2ACD11A6007CDFAF /* ShortkitApp.swift */; };
 		A01EBB1F2ACD11A7007CDFAF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */; };
-		A02A9A692D46D0A9000AB618 /* FeedbackError.wav in Resources */ = {isa = PBXBuildFile; fileRef = A02A9A672D46D0A9000AB618 /* FeedbackError.wav */; };
-		A02A9A6A2D46D0A9000AB618 /* FeedbackSuccess.wav in Resources */ = {isa = PBXBuildFile; fileRef = A02A9A682D46D0A9000AB618 /* FeedbackSuccess.wav */; };
+		A098EBAE2D5163DB005A484F /* CommandSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A098EBAD2D5163DB005A484F /* CommandSettings.swift */; };
+		A098EBB42D518D07005A484F /* TestProfile.json in Resources */ = {isa = PBXBuildFile; fileRef = A098EBB32D518D07005A484F /* TestProfile.json */; };
+		A099F4972D4C043300A720AE /* ShortkitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4952D4C043300A720AE /* ShortkitApp.swift */; };
+		A099F4982D4C043300A720AE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4942D4C043300A720AE /* AppDelegate.swift */; };
+		A099F4AF2D4C044100A720AE /* BackgroundService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F49F2D4C044100A720AE /* BackgroundService.swift */; };
+		A099F4B02D4C044100A720AE /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4AA2D4C044100A720AE /* MainWindow.swift */; };
+		A099F4B12D4C044100A720AE /* CommandExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4A02D4C044100A720AE /* CommandExecutor.swift */; };
+		A099F4B22D4C044100A720AE /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4992D4C044100A720AE /* AppConfig.swift */; };
+		A099F4B32D4C044100A720AE /* CommandsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4A72D4C044100A720AE /* CommandsTab.swift */; };
+		A099F4B42D4C044100A720AE /* TabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4AD2D4C044100A720AE /* TabsView.swift */; };
+		A099F4B52D4C044100A720AE /* CommandStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4A12D4C044100A720AE /* CommandStore.swift */; };
+		A099F4B62D4C044100A720AE /* InfoTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4A82D4C044100A720AE /* InfoTab.swift */; };
+		A099F4B72D4C044100A720AE /* LogTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4A92D4C044100A720AE /* LogTab.swift */; };
+		A099F4B82D4C044100A720AE /* MenuBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4AB2D4C044100A720AE /* MenuBar.swift */; };
+		A099F4B92D4C044100A720AE /* ProfileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4A22D4C044100A720AE /* ProfileManager.swift */; };
+		A099F4BB2D4C044100A720AE /* SettingsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A099F4AC2D4C044100A720AE /* SettingsTab.swift */; };
+		A099F4BD2D4C044100A720AE /* FeedbackSuccess.wav in Resources */ = {isa = PBXBuildFile; fileRef = A099F49C2D4C044100A720AE /* FeedbackSuccess.wav */; };
+		A099F4BE2D4C044100A720AE /* FeedbackError.wav in Resources */ = {isa = PBXBuildFile; fileRef = A099F49B2D4C044100A720AE /* FeedbackError.wav */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		A0151D0C2D43213900BFD59C /* CommandDirectory.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CommandDirectory.md; sourceTree = "<group>"; };
 		A0151D0D2D43213900BFD59C /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		A0151D0E2D43213900BFD59C /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		A0151D122D44230500BFD59C /* CommandsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandsTab.swift; sourceTree = "<group>"; };
-		A0151D142D4423D300BFD59C /* LogTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogTab.swift; sourceTree = "<group>"; };
-		A0151D162D4423FD00BFD59C /* InfoTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoTab.swift; sourceTree = "<group>"; };
-		A0151D1E2D4426AE00BFD59C /* SettingsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTab.swift; sourceTree = "<group>"; };
-		A0151D2C2D44439C00BFD59C /* CommandStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandStore.swift; sourceTree = "<group>"; };
-		A0151D2E2D4443D100BFD59C /* StatusBarMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarMenu.swift; sourceTree = "<group>"; };
-		A0151D322D44489800BFD59C /* TabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsView.swift; sourceTree = "<group>"; };
-		A0151D362D44514A00BFD59C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A01EBB172ACD11A6007CDFAF /* Shortkit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shortkit.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A01EBB1A2ACD11A6007CDFAF /* ShortkitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortkitApp.swift; sourceTree = "<group>"; };
 		A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A01EBB232ACD11A7007CDFAF /* Shortkit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Shortkit.entitlements; sourceTree = "<group>"; };
-		A02A9A672D46D0A9000AB618 /* FeedbackError.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = FeedbackError.wav; sourceTree = "<group>"; };
-		A02A9A682D46D0A9000AB618 /* FeedbackSuccess.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = FeedbackSuccess.wav; sourceTree = "<group>"; };
+		A098EBAD2D5163DB005A484F /* CommandSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandSettings.swift; sourceTree = "<group>"; };
+		A098EBB32D518D07005A484F /* TestProfile.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = TestProfile.json; sourceTree = "<group>"; };
+		A099F4942D4C043300A720AE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A099F4952D4C043300A720AE /* ShortkitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortkitApp.swift; sourceTree = "<group>"; };
+		A099F4992D4C044100A720AE /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		A099F49B2D4C044100A720AE /* FeedbackError.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = FeedbackError.wav; sourceTree = "<group>"; };
+		A099F49C2D4C044100A720AE /* FeedbackSuccess.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = FeedbackSuccess.wav; sourceTree = "<group>"; };
+		A099F49F2D4C044100A720AE /* BackgroundService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundService.swift; sourceTree = "<group>"; };
+		A099F4A02D4C044100A720AE /* CommandExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandExecutor.swift; sourceTree = "<group>"; };
+		A099F4A12D4C044100A720AE /* CommandStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandStore.swift; sourceTree = "<group>"; };
+		A099F4A22D4C044100A720AE /* ProfileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileManager.swift; sourceTree = "<group>"; };
+		A099F4A72D4C044100A720AE /* CommandsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandsTab.swift; sourceTree = "<group>"; };
+		A099F4A82D4C044100A720AE /* InfoTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoTab.swift; sourceTree = "<group>"; };
+		A099F4A92D4C044100A720AE /* LogTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogTab.swift; sourceTree = "<group>"; };
+		A099F4AA2D4C044100A720AE /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		A099F4AB2D4C044100A720AE /* MenuBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBar.swift; sourceTree = "<group>"; };
+		A099F4AC2D4C044100A720AE /* SettingsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTab.swift; sourceTree = "<group>"; };
+		A099F4AD2D4C044100A720AE /* TabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,15 +72,17 @@
 		A01EBB0E2ACD11A6007CDFAF = {
 			isa = PBXGroup;
 			children = (
-				A02A9A5E2D46CA1F000AB618 /* Main */,
-				A02A9A602D46CA56000AB618 /* Views */,
-				A02A9A622D46CA7B000AB618 /* Services */,
-				A02A9A662D46D047000AB618 /* Resources */,
-				A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */,
 				A01EBB232ACD11A7007CDFAF /* Shortkit.entitlements */,
-				A0151D0C2D43213900BFD59C /* CommandDirectory.md */,
+				A01EBB1E2ACD11A7007CDFAF /* Assets.xcassets */,
 				A0151D0D2D43213900BFD59C /* LICENSE */,
 				A0151D0E2D43213900BFD59C /* README.md */,
+				A098EBB32D518D07005A484F /* TestProfile.json */,
+				A0151D0C2D43213900BFD59C /* CommandDirectory.md */,
+				A099F4962D4C043300A720AE /* App */,
+				A099F4AE2D4C044100A720AE /* Views */,
+				A099F4A32D4C044100A720AE /* Services */,
+				A099F49A2D4C044100A720AE /* Config */,
+				A099F49E2D4C044100A720AE /* Resources */,
 				A01EBB182ACD11A6007CDFAF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -79,44 +95,65 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		A02A9A5E2D46CA1F000AB618 /* Main */ = {
+		A099F4962D4C043300A720AE /* App */ = {
 			isa = PBXGroup;
 			children = (
-				A01EBB1A2ACD11A6007CDFAF /* ShortkitApp.swift */,
-				A0151D362D44514A00BFD59C /* AppDelegate.swift */,
+				A099F4942D4C043300A720AE /* AppDelegate.swift */,
+				A099F4952D4C043300A720AE /* ShortkitApp.swift */,
 			);
-			path = Main;
+			path = App;
 			sourceTree = "<group>";
 		};
-		A02A9A602D46CA56000AB618 /* Views */ = {
+		A099F49A2D4C044100A720AE /* Config */ = {
 			isa = PBXGroup;
 			children = (
-				A0151D2E2D4443D100BFD59C /* StatusBarMenu.swift */,
-				A0151D322D44489800BFD59C /* TabsView.swift */,
-				A0151D122D44230500BFD59C /* CommandsTab.swift */,
-				A0151D142D4423D300BFD59C /* LogTab.swift */,
-				A0151D1E2D4426AE00BFD59C /* SettingsTab.swift */,
-				A0151D162D4423FD00BFD59C /* InfoTab.swift */,
+				A099F4992D4C044100A720AE /* AppConfig.swift */,
 			);
-			path = Views;
+			path = Config;
+			sourceTree = SOURCE_ROOT;
+		};
+		A099F49D2D4C044100A720AE /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				A099F49B2D4C044100A720AE /* FeedbackError.wav */,
+				A099F49C2D4C044100A720AE /* FeedbackSuccess.wav */,
+			);
+			path = Sounds;
 			sourceTree = "<group>";
 		};
-		A02A9A622D46CA7B000AB618 /* Services */ = {
+		A099F49E2D4C044100A720AE /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				A0151D2C2D44439C00BFD59C /* CommandStore.swift */,
-			);
-			path = Services;
-			sourceTree = "<group>";
-		};
-		A02A9A662D46D047000AB618 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				A02A9A672D46D0A9000AB618 /* FeedbackError.wav */,
-				A02A9A682D46D0A9000AB618 /* FeedbackSuccess.wav */,
+				A099F49D2D4C044100A720AE /* Sounds */,
 			);
 			path = Resources;
-			sourceTree = "<group>";
+			sourceTree = SOURCE_ROOT;
+		};
+		A099F4A32D4C044100A720AE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A099F49F2D4C044100A720AE /* BackgroundService.swift */,
+				A099F4A02D4C044100A720AE /* CommandExecutor.swift */,
+				A099F4A12D4C044100A720AE /* CommandStore.swift */,
+				A099F4A22D4C044100A720AE /* ProfileManager.swift */,
+			);
+			path = Services;
+			sourceTree = SOURCE_ROOT;
+		};
+		A099F4AE2D4C044100A720AE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A099F4AB2D4C044100A720AE /* MenuBar.swift */,
+				A099F4AA2D4C044100A720AE /* MainWindow.swift */,
+				A099F4AD2D4C044100A720AE /* TabsView.swift */,
+				A099F4A72D4C044100A720AE /* CommandsTab.swift */,
+				A098EBAD2D5163DB005A484F /* CommandSettings.swift */,
+				A099F4A92D4C044100A720AE /* LogTab.swift */,
+				A099F4AC2D4C044100A720AE /* SettingsTab.swift */,
+				A099F4A82D4C044100A720AE /* InfoTab.swift */,
+			);
+			path = Views;
+			sourceTree = SOURCE_ROOT;
 		};
 /* End PBXGroup section */
 
@@ -128,6 +165,7 @@
 				A01EBB132ACD11A6007CDFAF /* Sources */,
 				A01EBB142ACD11A6007CDFAF /* Frameworks */,
 				A01EBB152ACD11A6007CDFAF /* Resources */,
+				A0C0FF112D50000100D559D7 /* Sign Bundle */,
 			);
 			buildRules = (
 			);
@@ -178,29 +216,54 @@
 			files = (
 				A01EBB1F2ACD11A7007CDFAF /* Assets.xcassets in Resources */,
 				A0151D0F2D43213900BFD59C /* CommandDirectory.md in Resources */,
+				A099F4BD2D4C044100A720AE /* FeedbackSuccess.wav in Resources */,
+				A099F4BE2D4C044100A720AE /* FeedbackError.wav in Resources */,
 				A0151D102D43213900BFD59C /* LICENSE in Resources */,
-				A02A9A692D46D0A9000AB618 /* FeedbackError.wav in Resources */,
-				A02A9A6A2D46D0A9000AB618 /* FeedbackSuccess.wav in Resources */,
+				A098EBB42D518D07005A484F /* TestProfile.json in Resources */,
 				A0151D112D43213900BFD59C /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		A0C0FF112D50000100D559D7 /* Sign Bundle */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			alwaysOutOfDate = 1;
+			name = "Sign Bundle";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "APP=\"${TARGET_BUILD_DIR}/${WRAPPER_NAME}\"\nif [ ! -d \"$APP\" ]; then exit 0; fi\nTEAM=$(codesign -dv \"$APP\" 2>&1 | awk -F= '/^TeamIdentifier=/ {print $2}')\nif [ -n \"$TEAM\" ] && [ \"$TEAM\" != \"not set\" ]; then exit 0; fi\ncodesign --force --sign - \"$APP\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		A01EBB132ACD11A6007CDFAF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A0151D372D44514C00BFD59C /* AppDelegate.swift in Sources */,
-				A0151D152D4423D500BFD59C /* LogTab.swift in Sources */,
-				A0151D1F2D4426BA00BFD59C /* SettingsTab.swift in Sources */,
-				A0151D132D44230900BFD59C /* CommandsTab.swift in Sources */,
-				A0151D332D4448A300BFD59C /* TabsView.swift in Sources */,
-				A0151D2D2D44439E00BFD59C /* CommandStore.swift in Sources */,
-				A01EBB1B2ACD11A6007CDFAF /* ShortkitApp.swift in Sources */,
-				A0151D172D44240000BFD59C /* InfoTab.swift in Sources */,
-				A0151D2F2D4443D800BFD59C /* StatusBarMenu.swift in Sources */,
+				A098EBAE2D5163DB005A484F /* CommandSettings.swift in Sources */,
+				A099F4972D4C043300A720AE /* ShortkitApp.swift in Sources */,
+				A099F4982D4C043300A720AE /* AppDelegate.swift in Sources */,
+				A099F4AF2D4C044100A720AE /* BackgroundService.swift in Sources */,
+				A099F4B02D4C044100A720AE /* MainWindow.swift in Sources */,
+				A099F4B12D4C044100A720AE /* CommandExecutor.swift in Sources */,
+				A099F4B22D4C044100A720AE /* AppConfig.swift in Sources */,
+				A099F4B32D4C044100A720AE /* CommandsTab.swift in Sources */,
+				A099F4B42D4C044100A720AE /* TabsView.swift in Sources */,
+				A099F4B52D4C044100A720AE /* CommandStore.swift in Sources */,
+				A099F4B62D4C044100A720AE /* InfoTab.swift in Sources */,
+				A099F4B72D4C044100A720AE /* LogTab.swift in Sources */,
+				A099F4B82D4C044100A720AE /* MenuBar.swift in Sources */,
+				A099F4B92D4C044100A720AE /* ProfileManager.swift in Sources */,
+				A099F4BB2D4C044100A720AE /* SettingsTab.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -346,6 +409,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Shortkit;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -353,6 +417,7 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 12.4;
 				MARKETING_VERSION = 2.0;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lucasradouch.Shortkit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -380,6 +445,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Shortkit;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -387,6 +453,7 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 12.4;
 				MARKETING_VERSION = 2.0;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lucasradouch.Shortkit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
