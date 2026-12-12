@@ -81,12 +81,27 @@ enum AppNotifications {
     static func requestAccess(completion: ((NotificationAccess) -> Void)? = nil) {
         let work = {
             prepare()
-            NSApp.activate(ignoringOtherApps: true)
             let center = UNUserNotificationCenter.current()
-            center.requestAuthorization(options: [.alert, .sound]) { _, _ in
-                center.getNotificationSettings { settings in
-                    let result = access(from: settings)
-                    DispatchQueue.main.async { completion?(result) }
+            center.getNotificationSettings { settings in
+                if access(from: settings) == .allowed {
+                    DispatchQueue.main.async { completion?(.allowed) }
+                    return
+                }
+                DispatchQueue.main.async {
+                    let previous = NSApp.activationPolicy()
+                    NSApp.setActivationPolicy(.regular)
+                    NSApp.activate(ignoringOtherApps: true)
+                    center.requestAuthorization(options: [.alert, .sound]) { _, _ in
+                        DispatchQueue.main.async {
+                            if previous != .regular {
+                                NSApp.setActivationPolicy(previous)
+                            }
+                            center.getNotificationSettings { updated in
+                                let result = access(from: updated)
+                                DispatchQueue.main.async { completion?(result) }
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -94,6 +109,22 @@ enum AppNotifications {
             work()
         } else {
             DispatchQueue.main.async(execute: work)
+        }
+    }
+
+    static func askToEnable(completion: ((NotificationAccess) -> Void)? = nil) {
+        currentAccess { before in
+            if before == .allowed {
+                openSystemSettings()
+                completion?(.allowed)
+                return
+            }
+            requestAccess { after in
+                if after != .allowed {
+                    openSystemSettings()
+                }
+                completion?(after)
+            }
         }
     }
 

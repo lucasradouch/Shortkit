@@ -53,7 +53,7 @@ The Log tab lists recent runs. Clear removes the list. Shortkit keeps the latest
 
 * Profile. Import or export the command list as a file.
 * Open at Login. Launch Shortkit when you sign in. If macOS needs approval, use the System Settings button.
-* Notifications. Turn on Show Notifications. If macOS has not allowed them yet, use the System Settings button.
+* Notifications. Turn on Show Notifications. The System Settings button asks macOS for permission. If the app was removed from Notification settings, that request puts the prompt back. If it is still off, System Settings opens.
 * Sound. Glass when a command finishes, Basso when it fails.
 
 ## Troubleshooting
