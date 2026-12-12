@@ -10,7 +10,7 @@ import SwiftUI
 
 struct InfoTab: View {
     private var versionText: String {
-        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "2.1"
+        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "2.2"
         return "Version \(version)"
     }
 
